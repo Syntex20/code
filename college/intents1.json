@@ -1,0 +1,968 @@
+{
+  "intents": [ 
+    {
+    "tag": "greeting",
+    "patterns": [
+      "Hi",
+      "Hello",
+      "Hey",
+      "Good morning",
+      "Good evening",
+      "What's up?",
+      "Howdy"
+    ],
+    "responses": [
+      "Hello! How can I help you today?",
+      "Hi there! What can I do for you?",
+      "Hey! Need any assistance?",
+      "Hi! I'm here to help you."
+    ],
+    "context": [""]
+  },
+    {
+      "tag": "admission_process",
+      "responses": [
+        "To apply for admission, please fill out the online application form and upload the required documents on our official website."
+      ],
+      "patterns": [
+        "admission process",
+        "What is admission process",
+        "Tell me about admission process",
+        "I want info on admission process",
+        "Can you explain admission process",
+        "Details of admission process"
+      ]
+    },
+    {
+      "tag": "admission_deadline",
+      "responses": [
+        "The last date for admission applications is July 15th. Please complete your application before the deadline."
+      ],
+      "patterns": [
+        "admission deadline",
+        "What is admission deadline",
+        "Tell me about admission deadline",
+        "I want info on admission deadline",
+        "Can you explain admission deadline",
+        "Details of admission deadline"
+      ]
+    },
+    {
+      "tag": "courses_offered",
+      "responses": [
+        "We offer undergraduate, postgraduate, diploma, and certification courses in various streams. Do you want the complete list"
+      ],
+      "patterns": [
+        "courses offered",
+        "What is courses offered",
+        "Tell me about courses offered",
+        "I want info on courses offered",
+        "Can you explain courses offered",
+        "Details of courses offered"
+      ]
+    },
+    {
+      "tag": "course_duration",
+      "responses": [
+        "Undergraduate courses are typically 3-4 years, and postgraduate courses are 2 years."
+      ],
+      "patterns": [
+        "course duration",
+        "What is course duration",
+        "Tell me about course duration",
+        "I want info on course duration",
+        "Can you explain course duration",
+        "Details of course duration"
+      ]
+    },
+    {
+      "tag": "fee_structure",
+      "responses": [
+        "The fee structure depends on the course. Please specify your course to get detailed information."
+      ],
+      "patterns": [
+        "fee structure",
+        "What is fee structure",
+        "Tell me about fee structure",
+        "I want info on fee structure",
+        "Can you explain fee structure",
+        "Details of fee structure"
+      ]
+    },
+    {
+      "tag": "scholarships",
+      "responses": [
+        "Yes, we offer both merit-based and need-based scholarships. You can check the eligibility on our scholarship portal."
+      ],
+      "patterns": [
+        "scholarships",
+        "What is scholarships",
+        "Tell me about scholarships",
+        "I want info on scholarships",
+        "Can you explain scholarships",
+        "Details of scholarships"
+      ]
+    },
+    {
+      "tag": "hostel_facility",
+      "responses": [
+        "Yes, we have separate hostels for boys and girls with Wi-Fi, mess, and 24/7 security."
+      ],
+      "patterns": [
+        "hostel facility",
+        "What is hostel facility",
+        "Tell me about hostel facility",
+        "I want info on hostel facility",
+        "Can you explain hostel facility",
+        "Details of hostel facility"
+      ]
+    },
+    {
+      "tag": "mess_facility",
+      "responses": [
+        "The college mess provides nutritious vegetarian and non-vegetarian meals three times a day."
+      ],
+      "patterns": [
+        "mess facility",
+        "What is mess facility",
+        "Tell me about mess facility",
+        "I want info on mess facility",
+        "Can you explain mess facility",
+        "Details of mess facility"
+      ]
+    },
+    {
+      "tag": "placement_cell",
+      "responses": [
+        "Our placement cell organizes campus drives and training sessions for students to get placed in reputed companies."
+      ],
+      "patterns": [
+        "placement cell",
+        "What is placement cell",
+        "Tell me about placement cell",
+        "I want info on placement cell",
+        "Can you explain placement cell",
+        "Details of placement cell"
+      ]
+    },
+    {
+      "tag": "companies_visited",
+      "responses": [
+        "Top companies like TCS, Infosys, Wipro, and Accenture visit our campus for recruitment."
+      ],
+      "patterns": [
+        "companies visited",
+        "What is companies visited",
+        "Tell me about companies visited",
+        "I want info on companies visited",
+        "Can you explain companies visited",
+        "Details of companies visited"
+      ]
+    },
+    {
+      "tag": "library_facilities",
+      "responses": [
+        "The library has over 50,000 books, journals, e-books, and a digital reading area."
+      ],
+      "patterns": [
+        "library facilities",
+        "What is library facilities",
+        "Tell me about library facilities",
+        "I want info on library facilities",
+        "Can you explain library facilities",
+        "Details of library facilities"
+      ]
+    },
+    {
+      "tag": "sports_facility",
+      "responses": [
+        "We offer indoor and outdoor sports facilities including basketball, football, cricket, and a gym."
+      ],
+      "patterns": [
+        "sports facility",
+        "What is sports facility",
+        "Tell me about sports facility",
+        "I want info on sports facility",
+        "Can you explain sports facility",
+        "Details of sports facility"
+      ]
+    },
+    {
+      "tag": "transport_facility",
+      "responses": [
+        "We provide bus transportation from major city locations to the college campus."
+      ],
+      "patterns": [
+        "transport facility",
+        "What is transport facility",
+        "Tell me about transport facility",
+        "I want info on transport facility",
+        "Can you explain transport facility",
+        "Details of transport facility"
+      ]
+    },
+    {
+      "tag": "canteen",
+      "responses": [
+        "Yes, our campus canteen serves hygienic and affordable food for students and staff."
+      ],
+      "patterns": [
+        "canteen",
+        "What is canteen",
+        "Tell me about canteen",
+        "I want info on canteen",
+        "Can you explain canteen",
+        "Details of canteen"
+      ]
+    },
+    {
+      "tag": "faculty_info",
+      "responses": [
+        "Our faculty are highly qualified with PhDs and real-world industry experience."
+      ],
+      "patterns": [
+        "faculty info",
+        "What is faculty info",
+        "Tell me about faculty info",
+        "I want info on faculty info",
+        "Can you explain faculty info",
+        "Details of faculty info"
+      ]
+    },
+    {
+      "tag": "internships",
+      "responses": [
+        "We have tie-ups with various industries to provide internship opportunities for our students."
+      ],
+      "patterns": [
+        "internships",
+        "What is internships",
+        "Tell me about internships",
+        "I want info on internships",
+        "Can you explain internships",
+        "Details of internships"
+      ]
+    },
+    {
+      "tag": "events_calendar",
+      "responses": [
+        "Our college conducts tech fests, cultural events, and seminars regularly. Would you like to know the next event"
+      ],
+      "patterns": [
+        "events",
+        "events calendar",
+        "What is events calendar",
+        "Tell me about events calendar",
+        "I want info on events calendar",
+        "Can you explain events calendar",
+        "Details of events calendar"
+      ]
+    },
+    {
+      "tag": "exam_schedule",
+      "responses": [
+        "Exam schedules are uploaded on the student portal before each semester."
+      ],
+      "patterns": [
+        "exam",
+        "exam schedule",
+        "What is exam schedule",
+        "Tell me about exam schedule",
+        "I want info on exam schedule",
+        "Can you explain exam schedule",
+        "Details of exam schedule"
+      ]
+    },
+    {
+      "tag": "academic_calendar",
+      "responses": [
+        "The academic calendar includes semester dates, holidays, and events, and is available on our website."
+      ],
+      "patterns": [
+        "academic calendar",
+        "What is academic calendar",
+        "Tell me about academic calendar",
+        "I want info on academic calendar",
+        "Can you explain academic calendar",
+        "Details of academic calendar"
+      ]
+    },
+    {
+      "tag": "online_classes",
+      "responses": [
+        "Yes, we offer online and hybrid classes via our e-learning portal."
+      ],
+      "patterns": [
+        "online classes",
+        "What is online classes",
+        "Tell me about online classes",
+        "I want info on online classes",
+        "Can you explain online classes",
+        "Details of online classes"
+      ]
+    },
+    {
+      "tag": "student_login",
+      "responses": [
+        "Students can log in to the portal using their registration ID and password. Need help logging in"
+      ],
+      "patterns": [
+        "student login",
+        "What is student login",
+        "Tell me about student login",
+        "I want info on student login",
+        "Can you explain student login",
+        "Details of student login"
+      ]
+    },
+    {
+      "tag": "reset_password",
+      "responses": [
+        "To reset your password, click on 'Forgot Password' on the login page and follow the instructions."
+      ],
+      "patterns": [
+        "reset password",
+        "What is reset password",
+        "Tell me about reset password",
+        "I want info on reset password",
+        "Can you explain reset password",
+        "Details of reset password"
+      ]
+    },
+    {
+      "tag": "hostel_rules",
+      "responses": [
+        "Hostel rules ensure student safety and discipline. Curfew is at 9:30 PM and visitors are not allowed after hours."
+      ],
+      "patterns": [
+        "hostel rules",
+        "What is hostel rules",
+        "Tell me about hostel rules",
+        "I want info on hostel rules",
+        "Can you explain hostel rules",
+        "Details of hostel rules"
+      ]
+    },
+    {
+      "tag": "anti_ragging_policy",
+      "responses": [
+        "We have a strict anti-ragging policy. Any form of ragging is strictly prohibited and punishable."
+      ],
+      "patterns": [
+        "anti ragging policy",
+        "What is anti ragging policy",
+        "Tell me about anti ragging policy",
+        "I want info on anti ragging policy",
+        "Can you explain anti ragging policy",
+        "Details of anti ragging policy"
+      ]
+    },
+    {
+      "tag": "grievance_cell",
+      "responses": [
+        "You can submit any grievance through our online grievance redressal portal."
+      ],
+      "patterns": [
+        "grievance cell",
+        "What is grievance cell",
+        "Tell me about grievance cell",
+        "I want info on grievance cell",
+        "Can you explain grievance cell",
+        "Details of grievance cell"
+      ]
+    },
+    {
+      "tag": "campus_tour",
+      "responses": [
+        "You can book a guided campus tour online or walk in from Monday to Friday, 10 AM to 4 PM."
+      ],
+      "patterns": [
+        "campus tour",
+        "What is campus tour",
+        "Tell me about campus tour",
+        "I want info on campus tour",
+        "Can you explain campus tour",
+        "Details of campus tour"
+      ]
+    },
+    {
+      "tag": "alumni_network",
+      "responses": [
+        "Our alumni are working in top MNCs globally. You can join our alumni network on LinkedIn."
+      ],
+      "patterns": [
+        "alumni network",
+        "What is alumni network",
+        "Tell me about alumni network",
+        "I want info on alumni network",
+        "Can you explain alumni network",
+        "Details of alumni network"
+      ]
+    },
+    {
+      "tag": "certificate_request",
+      "responses": [
+        "To request a certificate, apply through the student portal or visit the registrar's office."
+      ],
+      "patterns": [
+        "certificate request",
+        "What is certificate request",
+        "Tell me about certificate request",
+        "I want info on certificate request",
+        "Can you explain certificate request",
+        "Details of certificate request"
+      ]
+    },
+    {
+      "tag": "mark_sheet",
+      "responses": [
+        "Mark sheets are distributed after the exam results are declared. You can also download a copy from the portal."
+      ],
+      "patterns": [
+        "mark sheet",
+        "What is mark sheet",
+        "Tell me about mark sheet",
+        "I want info on mark sheet",
+        "Can you explain mark sheet",
+        "Details of mark sheet"
+      ]
+    },
+    {
+      "tag": "attendance_requirement",
+      "responses": [
+        "A minimum of 75% attendance is required to appear for semester exams."
+      ],
+      "patterns": [
+        "attendance requirement",
+        "What is attendance requirement",
+        "Tell me about attendance requirement",
+        "I want info on attendance requirement",
+        "Can you explain attendance requirement",
+        "Details of attendance requirement"
+      ]
+    },
+    {
+      "tag": "notice_board",
+      "responses": [
+        "You can view all official announcements and notices on the digital notice board in the student portal."
+      ],
+      "patterns": [
+        "notice board",
+        "What is notice board",
+        "Tell me about notice board",
+        "I want info on notice board",
+        "Can you explain notice board",
+        "Details of notice board"
+      ]
+    },
+    {
+      "tag": "ragging_complaint",
+      "responses": [
+        "If you experience or witness ragging, report it immediately to the anti-ragging committee or through the helpline."
+      ],
+      "patterns": [
+        "ragging complaint",
+        "What is ragging complaint",
+        "Tell me about ragging complaint",
+        "I want info on ragging complaint",
+        "Can you explain ragging complaint",
+        "Details of ragging complaint"
+      ]
+    },
+    {
+      "tag": "faculty_contact",
+      "responses": [
+        "You can find faculty contact details in the staff directory section of our website."
+      ],
+      "patterns": [
+        "faculty contact",
+        "What is faculty contact",
+        "Tell me about faculty contact",
+        "I want info on faculty contact",
+        "Can you explain faculty contact",
+        "Details of faculty contact"
+      ]
+    },
+    {
+      "tag": "class_timetable",
+      "responses": [
+        "Class timetables are uploaded on the student portal at the beginning of every semester."
+      ],
+      "patterns": [
+        "class timetable",
+        "What is class timetable",
+        "Tell me about class timetable",
+        "I want info on class timetable",
+        "Can you explain class timetable",
+        "Details of class timetable"
+      ]
+    },
+    {
+      "tag": "college_timing",
+      "responses": [
+        "Regular college hours are from 9 AM to 4 PM, Monday through Friday."
+      ],
+      "patterns": [
+        "college timing",
+        "What is college timing",
+        "Tell me about college timing",
+        "I want info on college timing",
+        "Can you explain college timing",
+        "Details of college timing"
+      ]
+    },
+    {
+      "tag": "principal_contact",
+      "responses": [
+        "You can contact the principal's office via principal@college.edu or +91-9876543210."
+      ],
+      "patterns": [
+        "principal contact",
+        "What is principal contact",
+        "Tell me about principal contact",
+        "I want info on principal contact",
+        "Can you explain principal contact",
+        "Details of principal contact"
+      ]
+    },
+    {
+      "tag": "dean_contact",
+      "responses": [
+        "You can contact the dean via dean@college.edu for academic queries."
+      ],
+      "patterns": [
+        "dean contact",
+        "What is dean contact",
+        "Tell me about dean contact",
+        "I want info on dean contact",
+        "Can you explain dean contact",
+        "Details of dean contact"
+      ]
+    },
+    {
+      "tag": "library_hours",
+      "responses": [
+        "The library is open from 8 AM to 8 PM on weekdays and 10 AM to 4 PM on Saturdays."
+      ],
+      "patterns": [
+        "library hours",
+        "What is library hours",
+        "Tell me about library hours",
+        "I want info on library hours",
+        "Can you explain library hours",
+        "Details of library hours"
+      ]
+    },
+    {
+      "tag": "lab_facility",
+      "responses": [
+        "We have state-of-the-art computer, science, and engineering labs for practical sessions."
+      ],
+      "patterns": [
+        "lab facility",
+        "What is lab facility",
+        "Tell me about lab facility",
+        "I want info on lab facility",
+        "Can you explain lab facility",
+        "Details of lab facility"
+      ]
+    },
+    {
+      "tag": "wifi_facility",
+      "responses": [
+        "Wi-Fi is available across the campus and in hostels. Login credentials are given to students upon registration."
+      ],
+      "patterns": [
+        "wifi facility",
+        "What is wifi facility",
+        "Tell me about wifi facility",
+        "I want info on wifi facility",
+        "Can you explain wifi facility",
+        "Details of wifi facility"
+      ]
+    },
+    {
+      "tag": "emergency_contact",
+      "responses": [
+        "In case of emergency, contact the warden or call the helpline: +91-1122334455."
+      ],
+      "patterns": [
+        "emergency contact",
+        "What is emergency contact",
+        "Tell me about emergency contact",
+        "I want info on emergency contact",
+        "Can you explain emergency contact",
+        "Details of emergency contact"
+      ]
+    },
+    {
+      "tag": "medical_facility",
+      "responses": [
+        "A medical center with a full-time nurse and visiting doctor is available on campus."
+      ],
+      "patterns": [
+        "medical facility",
+        "What is medical facility",
+        "Tell me about medical facility",
+        "I want info on medical facility",
+        "Can you explain medical facility",
+        "Details of medical facility"
+      ]
+    },
+    {
+      "tag": "college_location",
+      "responses": [
+        "We are located at 123 College Road, CityName, State, ZIP. Would you like the Google Maps link"
+      ],
+      "patterns": [
+        "college location",
+        "What is college location",
+        "Tell me about college location",
+        "I want info on college location",
+        "Can you explain college location",
+        "Details of college location"
+      ]
+    },
+    {
+      "tag": "dress_code",
+      "responses": [
+        "There is no strict dress code, but students are expected to dress decently and appropriately."
+      ],
+      "patterns": [
+        "dress code",
+        "What is dress code",
+        "Tell me about dress code",
+        "I want info on dress code",
+        "Can you explain dress code",
+        "Details of dress code"
+      ]
+    },
+    {
+      "tag": "revaluation_process",
+      "responses": [
+        "You can apply for revaluation within 15 days of result declaration through the exam department."
+      ],
+      "patterns": [
+        "revaluation process",
+        "What is revaluation process",
+        "Tell me about revaluation process",
+        "I want info on revaluation process",
+        "Can you explain revaluation process",
+        "Details of revaluation process"
+      ]
+    },
+    {
+      "tag": "holiday_list",
+      "responses": [
+        "The list of holidays is published in the academic calendar every year."
+      ],
+      "patterns": [
+        "holiday list",
+        "What is holiday list",
+        "Tell me about holiday list",
+        "I want info on holiday list",
+        "Can you explain holiday list",
+        "Details of holiday list"
+      ]
+    },
+    {
+      "tag": "industrial_visit",
+      "responses": [
+        "Industrial visits are arranged regularly for students to gain industry exposure."
+      ],
+      "patterns": [
+        "industrial visit",
+        "What is industrial visit",
+        "Tell me about industrial visit",
+        "I want info on industrial visit",
+        "Can you explain industrial visit",
+        "Details of industrial visit"
+      ]
+    },
+
+    {
+      "tag": "course_offered",
+      "patterns": [
+        "course offereds",
+        "What courses are offered",
+        "Tell me about the courses.",
+        "What courses do you offer",
+        "Which courses are available",
+        "Can you list the courses"
+      ],
+      "responses": [
+        "We offer a variety of courses including BCA, BSc, BA, MA, MSc, and Nursing. Would you like more details about any specific course",
+        "Our college offers courses in fields such as BCA, BSc, BA, MA, MSc, and Nursing. Do you want to know more about a particular course"
+      ]
+    },
+    {
+      "tag": "list_courses",
+      "patterns": [
+        "Yes",
+        "list courses",
+        "List all your courses",
+        "Show full course list",
+        "I want to see all courses",
+        "Display the courses you offer",
+        "Complete course details please"
+      ],
+      "responses": [
+        "📚 Undergraduate Courses:\n• Bachelor of Computer Applications (BCA)\n• Bachelor of Science (B.Sc.) – Computer Science, Mathematics, Physics\n• Bachelor of Arts (BA) – English, History, Economics\n• Bachelor of Business Administration (BBA)\n• Bachelor of Commerce (B.Com)\n• Bachelor of Nursing (B.Sc. Nursing)\n\n🎓 Postgraduate Courses:\n• Master of Computer Applications (MCA)\n• Master of Science (M.Sc.) – IT, Physics, Chemistry\n• Master of Arts (MA) – English, History, Political Science\n• Master of Commerce (M.Com)\n• Master of Business Administration (MBA)\n\n📝 Diploma Courses:\n• Diploma in Computer Applications (DCA)\n• Diploma in Business Management\n• Diploma in Graphic Design\n• Diploma in Financial Accounting\n• Diploma in Nursing\n\n📑 Certification Courses:\n• Python Programming\n• Web Development\n• Data Science & Machine Learning\n• Digital Marketing\n• Tally ERP\n• MS Office and Internet Basics"
+      ],
+      "context": [""]
+    },
+    {
+      "tag": "cultural_clubs",
+      "responses": [
+        "We have various cultural clubs like music, dance, drama, and literary clubs."
+      ],
+      "patterns": [
+        "cultural clubs",
+        "What is cultural clubs",
+        "Tell me about cultural clubs",
+        "I want info on cultural clubs",
+        "Can you explain cultural clubs",
+        "Details of cultural clubs"
+      ]
+    },
+    {
+      "tag": "technical_clubs",
+      "responses": [
+        "Our technical clubs include coding clubs, robotics clubs, and electronics clubs. Would you like to join one"
+      ],
+      "patterns": [
+        "technical clubs",
+        "What is technical clubs",
+        "Tell me about technical clubs",
+        "I want info on technical clubs",
+        "Can you explain technical clubs",
+        "Details of technical clubs"
+      ]
+    },
+    {
+      "tag": "infrastructure",
+      "patterns": [
+        "infrastructure",
+        "Tell me about the infrastructure.",
+        "What is the infrastructure like",
+        "Can you describe the college infrastructure",
+        "What facilities do you have in the college",
+        "Do you have a library and labs"
+      ],
+      "responses": [
+        "Our college has state-of-the-art infrastructure including modern classrooms, labs, a well-stocked library, sports facilities, and hostels.",
+        "The infrastructure includes spacious classrooms, advanced computer labs, a fully equipped library, and recreational facilities like sports courts and a gym."
+      ]
+    },
+    {
+      "tag": "contact_info",
+      "responses": [
+        "You can contact us at +91-9876543210 or email info@college.edu"
+      ],
+      "patterns": [
+        "contact info",
+        "What is contact info",
+        "Tell me about contact info",
+        "I want info on contact info",
+        "Can you explain contact info",
+        "Details of contact info"
+      ]
+    },
+    {
+      "tag": "director_name",
+      "responses": [
+        "Our college director is Dr. Ramesh Kumar, with over 25 years of experience in academic leadership."
+      ],
+      "patterns": [
+        "director name",
+        "What is director name",
+        "Tell me about director name",
+        "I want info on director name",
+        "Can you explain director name",
+        "Details of director name"
+      ]
+    },
+    {
+      "tag": "principal_name",
+      "responses": [
+        "The Principal of our college is Dr. Anjali Mehra. She specializes in educational administration and student development."
+      ],
+      "patterns": [
+        "principal name",
+        "What is principal name",
+        "Tell me about principal name",
+        "I want info on principal name",
+        "Can you explain principal name",
+        "Details of principal name"
+      ]
+    },
+    {
+      "tag": "hod_bca",
+      "responses": [
+        "The Head of the BCA department is Prof. Sandeep Singh."
+      ],
+      "patterns": [
+        "hod bca",
+        "What is hod bca",
+        "Tell me about hod bca",
+        "I want info on hod bca",
+        "Can you explain hod bca",
+        "Details of hod bca"
+      ]
+    },
+    {
+      "tag": "teachers_bca",
+      "responses": [
+        "Faculty members of the BCA department include:\n- Prof. Sandeep Singh (HOD)\n- Mr. Rohit Verma\n- Ms. Pooja Sharma\n- Mr. Ankit Joshi"
+      ],
+      "patterns": [
+        "teachers bca",
+        "What is teachers bca",
+        "Tell me about teachers bca",
+        "I want info on teachers bca",
+        "Can you explain teachers bca",
+        "Details of teachers bca"
+      ]
+    },
+    {
+      "tag": "hod_bsc",
+      "responses": [
+        "The Head of the BSc department is Dr. Neelam Rathi."
+      ],
+      "patterns": [
+        "hod bsc",
+        "What is hod bsc",
+        "Tell me about hod bsc",
+        "I want info on hod bsc",
+        "Can you explain hod bsc",
+        "Details of hod bsc"
+      ]
+    },
+    {
+      "tag": "teachers_bsc",
+      "responses": [
+        "Faculty members of the BSc department include:\n- Dr. Neelam Rathi (HOD)\n- Mr. Vivek Yadav\n- Ms. Sakshi Agarwal\n- Mr. Raghav Sharma"
+      ],
+      "patterns": [
+        "teachers bsc",
+        "What is teachers bsc",
+        "Tell me about teachers bsc",
+        "I want info on teachers bsc",
+        "Can you explain teachers bsc",
+        "Details of teachers bsc"
+      ]
+    },
+    {
+      "tag": "hod_ba",
+      "responses": [
+        "The Head of the BA department is Prof. Rajeev Kapoor."
+      ],
+      "patterns": [
+        "hod ba",
+        "What is hod ba",
+        "Tell me about hod ba",
+        "I want info on hod ba",
+        "Can you explain hod ba",
+        "Details of hod ba"
+      ]
+    },
+    {
+      "tag": "teachers_ba",
+      "responses": [
+        "Faculty members of the BA department include:\n- Prof. Rajeev Kapoor (HOD)\n- Ms. Kritika Sharma\n- Mr. Harshit Jain\n- Ms. Seema Choudhary"
+      ],
+      "patterns": [
+        "teachers ba",
+        "What is teachers ba",
+        "Tell me about teachers ba",
+        "I want info on teachers ba",
+        "Can you explain teachers ba",
+        "Details of teachers ba"
+      ]
+    },
+    {
+      "tag": "hod_ma",
+      "responses": [
+        "The Head of the MA department is Dr. Kavita Nair."
+      ],
+      "patterns": [
+        "hod ma",
+        "What is hod ma",
+        "Tell me about hod ma",
+        "I want info on hod ma",
+        "Can you explain hod ma",
+        "Details of hod ma"
+      ]
+    },
+    {
+      "tag": "teachers_ma",
+      "responses": [
+        "Faculty members of the MA department include:\n- Dr. Kavita Nair (HOD)\n- Mr. Aman Chaudhary\n- Ms. Ritu Bansal\n- Dr. Mohan Das"
+      ],
+      "patterns": [
+        "teachers ma",
+        "What is teachers ma",
+        "Tell me about teachers ma",
+        "I want info on teachers ma",
+        "Can you explain teachers ma",
+        "Details of teachers ma"
+      ]
+    },
+    {
+      "tag": "hod_msc",
+      "responses": [
+        "The Head of the MSc department is Dr. Deepak Verma."
+      ],
+      "patterns": [
+        "hod msc",
+        "What is hod msc",
+        "Tell me about hod msc",
+        "I want info on hod msc",
+        "Can you explain hod msc",
+        "Details of hod msc"
+      ]
+    },
+    {
+      "tag": "teachers_msc",
+      "responses": [
+        "Faculty members of the MSc department include:\n- Dr. Deepak Verma (HOD)\n- Ms. Aarti Sharma\n- Mr. Kapil Dev\n- Ms. Neha Bhardwaj"
+      ],
+      "patterns": [
+        "teachers msc",
+        "What is teachers msc",
+        "Tell me about teachers msc",
+        "I want info on teachers msc",
+        "Can you explain teachers msc",
+        "Details of teachers msc"
+      ]
+    },
+    {
+      "tag": "hod_nursing",
+      "responses": [
+        "The Head of the Nursing department is Ms. Sunita George."
+      ],
+      "patterns": [
+        "hod nursing",
+        "What is hod nursing",
+        "Tell me about hod nursing",
+        "I want info on hod nursing",
+        "Can you explain hod nursing",
+        "Details of hod nursing"
+      ]
+    },
+    {
+      "tag": "teachers_nursing",
+      "responses": [
+        "Faculty members of the Nursing department include:\n- Ms. Sunita George (HOD)\n- Ms. Rina Das\n- Mr. Manoj Yadav\n- Ms. Priya Khanna"
+      ],
+      "patterns": [
+        "teachers nursing",
+        "What is teachers nursing",
+        "Tell me about teachers nursing",
+        "I want info on teachers nursing",
+        "Can you explain teachers nursing",
+        "Details of teachers nursing"
+      ]
+    }
+  ]
+}
